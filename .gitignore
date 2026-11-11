@@ -48,3 +48,4 @@ reports/
 # Agent job reports belong in the job folder, never at the repo root (they reached the public mirror once)
 /RESULT.md
 /VERDICT.md
+__pycache__/
